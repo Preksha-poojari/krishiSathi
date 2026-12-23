@@ -1,0 +1,6 @@
+{
+  "name": "KrishiSathi — Pesticide Advisory & Organic Farming",
+  "description": "Crop-wise safe pesticide usage advisory, dosage calculator, pre-harvest safety tracker, organic farming awareness library, farmer query portal, and admin management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
